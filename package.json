@@ -1,0 +1,14 @@
+{
+  "name": "vectra-aerospace-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VECTRA Aerospace — Next-Generation Autonomous Drone Delivery Management Platform",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,blue \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
